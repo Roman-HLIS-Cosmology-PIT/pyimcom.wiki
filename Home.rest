@@ -2,4 +2,4 @@ Welcome to the pyimcom wiki!
 
 Available help here:
 
-- `List of test files hosted here <Dir.rst>`_.
+- `List of test files hosted here <Dir.rest>`_.

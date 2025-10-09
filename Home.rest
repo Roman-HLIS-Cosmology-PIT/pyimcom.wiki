@@ -2,4 +2,4 @@ Welcome to the pyimcom wiki!
 
 Available help here:
 
-- `List of test files hosted here <Dir.rest>`_.
+- `List of test files hosted here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/Dir>`_.

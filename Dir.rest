@@ -1,4 +1,4 @@
 This directory contains the following test files:
 
-- `compression test file <compressiontest_F_02_11.fits>`_
+- Compression test file: `here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/compressiontest_F_02_11.fits>`_
 

@@ -16,3 +16,4 @@ This directory contains the following test files:
     - Diff cutouts:
         - `13912_17 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/13912_17_diff_cutout.fits>`_
         - `670_12 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/670_12_diff_cutout.fits>`_
+    - `Config <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/test_imsubtract_config.json>`_

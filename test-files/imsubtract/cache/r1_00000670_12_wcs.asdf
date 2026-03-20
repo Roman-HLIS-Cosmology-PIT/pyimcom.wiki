@@ -1,0 +1,59 @@
+#ASDF 1.0.0
+#ASDF_STANDARD 1.6.0
+%YAML 1.1
+%TAG ! tag:stsci.edu:asdf/
+--- !core/asdf-1.1.0
+asdf_library: !core/software-1.0.0 {author: The ASDF Developers, homepage: 'http://github.com/asdf-format/asdf',
+  name: asdf, version: 5.0.0}
+history:
+  extensions:
+  - !core/extension_metadata-1.0.0
+    extension_class: asdf.extension._manifest.ManifestExtension
+    extension_uri: asdf://asdf-format.org/core/extensions/core-1.6.0
+    manifest_software: !core/software-1.0.0 {name: asdf_standard, version: 1.1.1}
+    software: !core/software-1.0.0 {name: asdf, version: 5.0.0}
+  - !core/extension_metadata-1.0.0
+    extension_class: asdf.extension._manifest.ManifestExtension
+    extension_uri: asdf://astropy.org/astropy/extensions/astropy-1.3.0
+    software: !core/software-1.0.0 {name: asdf-astropy, version: 0.8.0}
+wcs: !<tag:astropy.org:astropy/wcs/wcs-1.0.0>
+  attrs: {naxis: 2, pixel_bounds: null}
+  hdulist: !<tag:astropy.org:astropy/fits/fits-1.1.0>
+  - header:
+    - [SIMPLE, true, conforms to FITS standard]
+    - [BITPIX, 8, array data type]
+    - [NAXIS, 0, number of array dimensions]
+    - [WCSAXES, 2, Number of coordinate axes]
+    - [CRPIX1, 2044.5, Pixel coordinate of reference point]
+    - [CRPIX2, 2044.5, Pixel coordinate of reference point]
+    - [PC1_1, -2.9668344622261e-05, Coordinate transformation matrix element]
+    - [PC1_2, -4.3312234436322e-06, Coordinate transformation matrix element]
+    - [PC2_1, -4.8192121309572e-06, Coordinate transformation matrix element]
+    - [PC2_2, 2.8261796793995e-05, Coordinate transformation matrix element]
+    - [CDELT1, 1.0, '[deg] Coordinate increment at reference point']
+    - [CDELT2, 1.0, '[deg] Coordinate increment at reference point']
+    - [CUNIT1, deg, Units of coordinate increment and value]
+    - [CUNIT2, deg, Units of coordinate increment and value]
+    - [CTYPE1, RA---TAN-SIP, TAN (gnomonic) projection + SIP distortions]
+    - [CTYPE2, DEC--TAN-SIP, TAN (gnomonic) projection + SIP distortions]
+    - [CRVAL1, 9.0078358108798, '[deg] Coordinate value at reference point']
+    - [CRVAL2, -44.618295890693, '[deg] Coordinate value at reference point']
+    - [LONPOLE, 180.0, '[deg] Native longitude of celestial pole']
+    - [LATPOLE, -44.618295890693, '[deg] Native latitude of celestial pole']
+    - [MJDREF, 0.0, '[d] MJD of fiducial time']
+    - [RADESYS, ICRS, Equatorial coordinate system]
+    - [A_ORDER, 2, 'SIP polynomial order, axis 0, detector to sky']
+    - [A_0_0, -2.0139943373833e-05, SIP distortion coefficient]
+    - [A_0_1, 2.49889773366291e-07, SIP distortion coefficient]
+    - [A_0_2, -2.0882493309252e-10, SIP distortion coefficient]
+    - [A_1_0, 5.4653498103414e-07, SIP distortion coefficient]
+    - [A_1_1, 5.21874842585059e-10, SIP distortion coefficient]
+    - [A_2_0, 4.0169847956811e-11, SIP distortion coefficient]
+    - [B_ORDER, 2, 'SIP polynomial order, axis 1, detector to sky']
+    - [B_0_0, 7.24142749035255e-05, SIP distortion coefficient]
+    - [B_0_1, 4.84350339142646e-07, SIP distortion coefficient]
+    - [B_0_2, 1.43062917007169e-09, SIP distortion coefficient]
+    - [B_1_0, 3.40884237581491e-07, SIP distortion coefficient]
+    - [B_1_1, 1.80983940777932e-10, SIP distortion coefficient]
+    - [B_2_0, 9.08727255670673e-10, SIP distortion coefficient]
+...

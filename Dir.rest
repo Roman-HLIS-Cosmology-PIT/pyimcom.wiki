@@ -3,3 +3,5 @@ This directory contains the following test files:
 - Compression test file: `here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/compressiontest_F_02_11.fits>`_
 
 - PSF test file: `here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/psf_test.fits>`_
+
+- Imsubtract test files: `here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract>`_

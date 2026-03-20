@@ -5,6 +5,14 @@ This directory contains the following test files:
 - PSF test file: `here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/psf_test.fits>`_
 
 - Imsubtract test files:
-    - `Cache <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/cache/>`_
-    - `Blocks <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/blocks/>`_
-    - `Diff cutouts <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/>`_
+    - Coadds:
+        - `13912_17 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/cache/r1_00013912_17.fits.gz>`_
+        - `670_12 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/cache/r1_00000670_12.fits.gz>`_
+    - Blocks:
+        - `H1_32_00 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/blocks/im3x2-H1_32_00.fits>`_
+        - `H1_35_02 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/blocks/im3x2-H1_35_02.fits>`_
+        - `H1_36_02 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/blocks/im3x2-H1_36_02.fits>`_
+        - `H1_37_02 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/blocks/im3x2-H1_37_02.fits>`_
+    - Diff cutouts:
+        - `13912_17 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/13912_17_diff_cutout.fits>`_
+        - `670_12 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/670_12_diff_cutout.fits>`_

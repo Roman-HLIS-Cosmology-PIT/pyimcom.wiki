@@ -4,4 +4,7 @@ This directory contains the following test files:
 
 - PSF test file: `here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/psf_test.fits>`_
 
-- Imsubtract test files: `here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract>`_
+- Imsubtract test files:
+    - `Cache <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/cache/>`_
+    - `Blocks <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/blocks/>`_
+    - `Diff cutouts <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/>`_

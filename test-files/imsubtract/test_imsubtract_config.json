@@ -37,7 +37,7 @@
     "OUTMAPS": "USTN",
     "OUT": "https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/blocks/im3x2-H1",
     "TEMPFILE": "$TMPDIR",
-    "INLAYERCACHE": "https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/cache/r1",
+    "INLAYERCACHE": "$CACHE",
     "NOUT": 1,
     "OUTPSF": "GAUSSIAN",
     "EXTRASMOOTH": 0.8493218002880191,

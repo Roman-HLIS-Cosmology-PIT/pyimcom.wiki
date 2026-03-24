@@ -13,6 +13,9 @@ This directory contains the following test files:
     - WCS:
         - `13912_17 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/cache/r1_00013912_17_wcs.asdf>`_
         - `670_12 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/cache/r1_00000670_12_wcs.asdf>`_
+    - PSF:
+        - `13912_17 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/cache/r1.psf/psf_13912.fits>`_
+        - `670_12 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/cache/r1.psf/psf_670.fits>`_
     - Blocks:
         - `H1_32_00 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/blocks/im3x2-H1_32_00.fits>`_
         - `H1_35_02 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/blocks/im3x2-H1_35_02.fits>`_

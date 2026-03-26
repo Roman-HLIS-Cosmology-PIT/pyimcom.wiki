@@ -4,21 +4,24 @@
 %TAG ! tag:stsci.edu:asdf/
 --- !core/asdf-1.1.0
 asdf_library: !core/software-1.0.0 {author: The ASDF Developers, homepage: 'http://github.com/asdf-format/asdf',
-  name: asdf, version: 5.0.0}
+  name: asdf, version: 5.2.0}
 history:
   extensions:
   - !core/extension_metadata-1.0.0
     extension_class: asdf.extension._manifest.ManifestExtension
     extension_uri: asdf://asdf-format.org/core/extensions/core-1.6.0
-    manifest_software: !core/software-1.0.0 {name: asdf_standard, version: 1.1.1}
-    software: !core/software-1.0.0 {name: asdf, version: 5.0.0}
+    manifest_software: !core/software-1.0.0 {name: asdf_standard, version: 1.5.0}
+    software: !core/software-1.0.0 {name: asdf, version: 5.2.0}
   - !core/extension_metadata-1.0.0
     extension_class: asdf.extension._manifest.ManifestExtension
-    extension_uri: asdf://astropy.org/astropy/extensions/astropy-1.3.0
-    software: !core/software-1.0.0 {name: asdf-astropy, version: 0.8.0}
+    extension_uri: asdf://astropy.org/astropy/extensions/astropy-1.5.0
+    software: !core/software-1.0.0 {name: asdf-astropy, version: 0.10.1}
 wcs: !<tag:astropy.org:astropy/wcs/wcs-1.0.0>
-  attrs: {naxis: 2, pixel_bounds: null}
-  hdulist: !<tag:astropy.org:astropy/fits/fits-1.1.0>
+  attrs:
+    naxis: 2
+    pixel_bounds: null
+    pixel_shape: [4088, 4088]
+  hdulist: !<tag:astropy.org:astropy/fits/fits-1.2.0>
   - header:
     - [SIMPLE, true, conforms to FITS standard]
     - [BITPIX, 8, array data type]
@@ -29,7 +32,7 @@ wcs: !<tag:astropy.org:astropy/wcs/wcs-1.0.0>
     - [PC1_1, -2.9668344622261e-05, Coordinate transformation matrix element]
     - [PC1_2, -4.3312234436322e-06, Coordinate transformation matrix element]
     - [PC2_1, -4.8192121309572e-06, Coordinate transformation matrix element]
-    - [PC2_2, 2.8261796793995e-05, Coordinate transformation matrix element]
+    - [PC2_2, 2.8261796793996e-05, Coordinate transformation matrix element]
     - [CDELT1, 1.0, '[deg] Coordinate increment at reference point']
     - [CDELT2, 1.0, '[deg] Coordinate increment at reference point']
     - [CUNIT1, deg, Units of coordinate increment and value]
@@ -43,17 +46,17 @@ wcs: !<tag:astropy.org:astropy/wcs/wcs-1.0.0>
     - [MJDREF, 0.0, '[d] MJD of fiducial time']
     - [RADESYS, ICRS, Equatorial coordinate system]
     - [A_ORDER, 2, 'SIP polynomial order, axis 0, detector to sky']
-    - [A_0_0, -2.0139943373833e-05, SIP distortion coefficient]
-    - [A_0_1, 2.49889773366291e-07, SIP distortion coefficient]
-    - [A_0_2, -2.0882493309252e-10, SIP distortion coefficient]
-    - [A_1_0, 5.4653498103414e-07, SIP distortion coefficient]
-    - [A_1_1, 5.21874842585059e-10, SIP distortion coefficient]
-    - [A_2_0, 4.0169847956811e-11, SIP distortion coefficient]
+    - [A_0_0, -2.0139945543971e-05, SIP distortion coefficient]
+    - [A_0_1, 2.49889776725658e-07, SIP distortion coefficient]
+    - [A_0_2, -2.0882493317159e-10, SIP distortion coefficient]
+    - [A_1_0, 5.46534980827984e-07, SIP distortion coefficient]
+    - [A_1_1, 5.21874842617455e-10, SIP distortion coefficient]
+    - [A_2_0, 4.01698481094838e-11, SIP distortion coefficient]
     - [B_ORDER, 2, 'SIP polynomial order, axis 1, detector to sky']
-    - [B_0_0, 7.24142749035255e-05, SIP distortion coefficient]
-    - [B_0_1, 4.84350339142646e-07, SIP distortion coefficient]
-    - [B_0_2, 1.43062917007169e-09, SIP distortion coefficient]
-    - [B_1_0, 3.40884237581491e-07, SIP distortion coefficient]
-    - [B_1_1, 1.80983940777932e-10, SIP distortion coefficient]
-    - [B_2_0, 9.08727255670673e-10, SIP distortion coefficient]
+    - [B_0_0, 7.24142902396679e-05, SIP distortion coefficient]
+    - [B_0_1, 4.84350303283464e-07, SIP distortion coefficient]
+    - [B_0_2, 1.43062917152329e-09, SIP distortion coefficient]
+    - [B_1_0, 3.40884236022792e-07, SIP distortion coefficient]
+    - [B_1_1, 1.80983941357915e-10, SIP distortion coefficient]
+    - [B_2_0, 9.08727255422301e-10, SIP distortion coefficient]
 ...

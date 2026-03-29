@@ -6,6 +6,8 @@ This directory contains the following test files:
 
 - Piff test file: `here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/ffov_13906_11.piff>`_
 
+- Observation sequence for OU2024 run: `here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/Roman_WAS_obseq_11_1_23.fits>`_
+
 - Imsubtract test files:
     - Coadds:
         - `13912_17 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/cache/r1_00013912_17.fits.gz>`_
@@ -25,3 +27,7 @@ This directory contains the following test files:
         - `13912_17 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/13912_17_diff_cutout.fits>`_
         - `670_12 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/670_12_diff_cutout.fits>`_
     - `Config <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imsubtract/test_imsubtract_config.json>`_
+
+- PSF split test files:
+    - `670 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/allpsf/testpsf_670.fits>`_
+    - `13912  <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/allpsf/testpsf_13912.fits>`_

@@ -31,3 +31,17 @@ This directory contains the following test files:
 - PSF split test files:
     - `670 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/allpsf/testpsf_670.fits>`_
     - `13912  <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/allpsf/testpsf_13912.fits>`_
+
+- Imdestripe test files:
+    - L2 ASDF images (unneeded fields zeroed/compressed):
+        - `1433_11 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imdestripe/sim_L2_F184_1433_11.asdf>`_
+        - `1433_12 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imdestripe/sim_L2_F184_1433_12.asdf>`_
+        - `14844_6 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imdestripe/sim_L2_F184_14844_6.asdf>`_
+    - FITS masks:
+        - `1433_11 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imdestripe/sim_L2_F184_1433_11_mask.fits.gz>`_
+        - `1433_12 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imdestripe/sim_L2_F184_1433_12_mask.fits.gz>`_
+        - `14844_6 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imdestripe/sim_L2_F184_14844_6_mask.fits.gz>`_
+    - Noise images (only 2 layers):
+        - `1433_11 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imdestripe/sim_L2_F184_1433_11_noise.asdf>`_
+        - `1433_12 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imdestripe/sim_L2_F184_1433_12_noise.asdf>`_
+        - `14844_6 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/imdestripe/sim_L2_F184_14844_6_noise.asdf>`_

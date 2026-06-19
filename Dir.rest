@@ -5,7 +5,6 @@ This directory contains the following test files:
 - PSF test file: `here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/psf_test.fits>`_
 
 - Piff test files:
-    - `11 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/ffov_13906_11.piff>`_
     - `17 <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/ffov_13906_17.piff>`_
 
 - Observation sequence for OU2024 run: `here <https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom/wiki/test-files/Roman_WAS_obseq_11_1_23.fits>`_
